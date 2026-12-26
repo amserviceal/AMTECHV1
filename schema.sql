@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS site_data (
+  id TEXT PRIMARY KEY,
+  json TEXT NOT NULL
+);

@@ -1,0 +1,12 @@
+name = "am-tech"
+pages_build_output_dir = "."
+compatibility_date = "2025-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "am-tech-db"
+database_id = "PASTE_YOUR_D1_DATABASE_ID_HERE"
+
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "am-tech-images"
